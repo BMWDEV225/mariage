@@ -467,11 +467,12 @@ miséricorde. »
 
         // Exemple Côte d'Ivoire : 2250700000000
 
-        const whatsappNumber = "";
+        const whatsappNumber = "2250502182424";
 
         document.getElementById("rsvpButton")
 
-        .addEventListener("click", () => {
+        .addEventListener("click", (e) => {
+    e.preventDefault();
 
             if (!whatsappNumber) {
 
@@ -485,7 +486,7 @@ miséricorde. »
 
             const message = encodeURIComponent(
 
-                "Bonjour, je vous confirme ma présence à votre mariage. Félicitations !"
+             "Bonjour, je vous confirme ma présence au mariage. Nom : "
 
             );
 
